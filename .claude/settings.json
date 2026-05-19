@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "enabledSkills": [
+    "ui-ux-pro-max",
+    "frontend-design",
+    "fetch-library-docs",
+    "theme-factory",
+    "claude-api",
+    "stripe:stripe-best-practices",
+    "security-review",
+    "code-review:code-review",
+    "simplify"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install)",
+      "Bash(pnpm dev)",
+      "Bash(pnpm build)",
+      "Bash(pnpm lint)",
+      "Bash(pnpm typecheck)",
+      "Bash(pnpm test*)",
+      "Bash(pnpm db:*)",
+      "Bash(npx prisma*)",
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git branch*)",
+      "Bash(git checkout*)"
+    ]
+  }
+}

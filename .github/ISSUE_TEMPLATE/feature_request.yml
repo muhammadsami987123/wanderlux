@@ -1,0 +1,102 @@
+name: ✨ Feature Request
+description: Suggest a new feature or enhancement for Wanderlux
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+assignees:
+  - muhammadsami987123
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! 💜
+        Before submitting, please check if a similar request already exists.
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      options:
+        - label: I have searched [existing issues](https://github.com/muhammadsami987123/wanderlux/issues) and discussions.
+          required: true
+        - label: This feature aligns with the Wanderlux vision (futuristic luxury travel).
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve? Who is it for?
+      placeholder: As a traveler planning a multi-city trip, I struggle to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you'd like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What other approaches did you think about? Why is your proposal better?
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the platform does this affect?
+      multiple: true
+      options:
+        - Homepage / Marketing
+        - Flight Booking
+        - Hotel Booking
+        - Visa Assistance
+        - Travel Packages
+        - Destinations Explorer (3D)
+        - User Dashboard
+        - Admin Panel
+        - Authentication
+        - Payments (Stripe)
+        - Blog / Guides
+        - AI Travel Assistant
+        - Design System / UI
+        - Performance
+        - Accessibility
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - 🔥 Critical — blocks core experience
+        - ⚡ High — major UX improvement
+        - ✨ Medium — nice quality-of-life upgrade
+        - 💡 Low — exploratory idea
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups / References
+      description: Attach screenshots, Figma links, or references from other products that inspired this.
+
+  - type: textarea
+    id: technical
+    attributes:
+      label: Technical Notes
+      description: If you have implementation ideas (libraries, API design, data model), share them here.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Anything else?
